@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>دیسی صحت | گھریلو علاج اور ہیلتھ ٹپس</title>
+  <meta name="description" content="اردو میں دیسی صحت کے ٹپس، گھریلو علاج، غذائیت، فٹنس اور عمومی ہیلتھ رہنمائی۔ معلوماتی ویب سائٹ۔" />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root{--pri:#16a34a;--sec:#0f766e;--bg:#f7faf9;--txt:#0f172a}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial; background:var(--bg); color:var(--txt)}
+    header{background:linear-gradient(135deg,var(--pri),var(--sec)); color:#fff}
+    .wrap{max-width:1100px;margin:auto;padding:20px}
+    nav{display:flex;gap:14px;flex-wrap:wrap}
+    nav a{color:#eafff7;text-decoration:none;font-weight:600}
+    .hero{padding:28px 0}
+    .hero h1{margin:0 0 8px;font-size:30px}
+    .hero p{margin:0;opacity:.95}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:#fff;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.08);padding:18px}
+    .card h2{margin:0 0 10px;font-size:20px}
+    .tag{display:inline-block;background:#eafff7;color:#065f46;padding:4px 10px;border-radius:999px;font-size:12px;margin-bottom:8px}
+    ul{padding-left:18px}
+    .cta{background:#ecfeff;border:1px solid #cffafe}
+    footer{background:#020617;color:#cbd5f5}
+    footer a{color:#a7f3d0;text-decoration:none}
+    .muted{color:#64748b;font-size:14px}
+    form input, form textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #cbd5e1}
+    form button{background:var(--pri);color:#fff;border:none;border-radius:10px;padding:10px 14px;cursor:pointer}
+    form button:hover{filter:brightness(.95)}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="#">ہوم</a>
+      <a href="#desi">دیسی ٹپس</a>
+      <a href="#gharelu">گھریلو علاج</a>
+      <a href="#ghiza">غذائیت</a>
+      <a href="#fitness">فٹنس</a>
+      <a href="#contact">رابطہ</a>
+    </nav>
+    <div class="hero">
+      <h1>دیسی صحت</h1>
+      <p>اردو میں مستند، سادہ اور مفید ہیلتھ رہنمائی</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="grid">
+    <article class="card" id="desi">
+      <span class="tag">دیسی ٹپس</span>
+      <h2>روزمرہ صحت کے دیسی نسخے</h2>
+      <ul>
+        <li>ادرک اور شہد: نزلہ و زکام میں مددگار</li>
+        <li>ہلدی والا دودھ: سوزش اور نیند کے لیے مفید</li>
+        <li>زیرہ پانی: ہاضمہ بہتر کرنے میں مدد</li>
+      </ul>
+      <p class="muted">نوٹ: شدید بیماری میں ڈاکٹر سے رجوع کریں۔</p>
+    </article>
+
+    <article class="card" id="gharelu">
+      <span class="tag">گھریلو علاج</span>
+      <h2>سادہ گھریلو علاج</h2>
+      <ul>
+        <li>سر درد: پودینے کی چائے</li>
+        <li>کھانسی: شہد اور لیموں نیم گرم پانی میں</li>
+        <li>بدہضمی: سونف کا قہوہ</li>
+      </ul>
+    </article>
+
+    <article class="card" id="ghiza">
+      <span class="tag">غذائیت</span>
+      <h2>صحت مند غذا</h2>
+      <ul>
+        <li>پانی کا مناسب استعمال</li>
+        <li>سبزیاں، دالیں اور پھل</li>
+        <li>کم چینی اور کم تلی ہوئی اشیاء</li>
+      </ul>
+    </article>
+
+    <article class="card" id="fitness">
+      <span class="tag">فٹنس</span>
+      <h2>ہلکی پھلکی ورزش</h2>
+      <ul>
+        <li>روزانہ 20–30 منٹ واک</li>
+        <li>اسٹریچنگ اور سانس کی مشقیں</li>
+        <li>موبائل سے وقفہ</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="card cta" id="contact" style="margin-top:16px">
+    <h2>رابطہ کریں</h2>
+    <p class="muted">سوال یا مشورہ بھیجیں (طبی تشخیص فراہم نہیں کی جاتی)</p>
+    <form onsubmit="event.preventDefault(); alert('آپ کا پیغام موصول ہو گیا۔');">
+      <input placeholder="نام" required />
+      <br/><br/>
+      <textarea rows="4" placeholder="پیغام" required></textarea>
+      <br/><br/>
+      <button type="submit">بھیجیں</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 دیسی صحت</p>
+    <p class="muted">ڈسکلیمر: یہ ویب سائٹ صرف معلوماتی مقاصد کے لیے ہے۔ کسی بھی طبی مسئلے میں مستند ڈاکٹر سے رجوع کریں۔</p>
+  </div>
+</footer>
+</body>
+</html>
